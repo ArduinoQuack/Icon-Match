@@ -1,31 +1,36 @@
 # Icon Match
 
-Keeps app icons in the OneGlass style on rooted Samsung phones. Uses the installed icon pack first and creates a matching logo when an icon is missing.
+Automatically match your app icons to OneGlass on Samsung One UI.
 
-## Download
+[Download](https://github.com/ArduinoQuack/Icon-Match/releases) · [Report a bug](https://github.com/ArduinoQuack/Icon-Match/issues)
 
-Get the APK from [Releases](https://github.com/ArduinoQuack/Icon-Match/releases).
+## Features
 
-## Setup
+- Apply matching icons to all your apps at once.
+- Automatically match new apps when you install them.
+- Generate missing logos with AI using the same glass frame.
+- Browse the full OneGlass library and choose icons yourself.
+- Hide system apps and apps that are already matched.
+- Keep an app’s original icon or restore previous changes.
 
-1. Install OneGlass and Icon Match.
+## Requirements
+
+- A rooted Samsung phone running One UI.
+- OneGlass installed.
+- An OpenAI-compatible API connection for AI generation.
+
+## Getting started
+
+1. Install the APK from [Releases](https://github.com/ArduinoQuack/Icon-Match/releases).
 2. Open Icon Match and grant root access.
-3. Use **Apply to all** to match installed apps.
-4. Turn on automatic matching for new apps.
+3. Tap **Apply to all**.
+4. Enable automatic matching to handle apps you install later.
 
-Good Lock's icon theme can stay off. Choose another icon opens the OneGlass library. Individual apps can be skipped or restored.
+You don’t need to apply an icon theme through Good Lock. Configure your AI service in Settings to generate icons missing from the pack.
 
-For missing logos, configure your own OpenAI-compatible service in Settings. The default model is GPT-6.1 Sol. API credentials are not included.
+To remove Icon Match, restore your icons in the app before uninstalling.
 
-## Compatibility
-
-Developed for a rooted Galaxy S24+ running Android 16 / One UI 8.5. Samsung's icon handling varies between versions.
-
-Clock and Calendar are confirmed working. Version 0.16 changes how One UI Home refreshes ordinary icons; the Maps and RVX fix still needs confirmation on the phone. A successful framework check does not guarantee the visible launcher tile has updated.
-
-Applying a batch reloads One UI Home, so it may redraw. Restore icons in Icon Match before clearing its data or uninstalling it.
-
-## Build
+## Building
 
 Requires Python 3, a JDK, Android SDK platform 36 and build-tools 36.0.0.
 
@@ -33,4 +38,6 @@ Requires Python 3, a JDK, Android SDK platform 36 and build-tools 36.0.0.
 python3 build.py --sdk /path/to/android-sdk --jdk /path/to/jdk
 ```
 
-The build includes two resource-only rendering packages. They are signed with the app and installed through root. Signing keys, API keys, Samsung framework sources and OneGlass artwork are excluded.
+## Credits
+
+[OneGlass](https://play.google.com/store/search?q=OneGlass&c=apps) supplies the icon style and library. Icon Match is an independent project; OneGlass artwork is not included in this repository.
