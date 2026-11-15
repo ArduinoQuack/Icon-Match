@@ -1,0 +1,1 @@
+package android.content;public class AttributionSource{public final int uid;public String pkg;public AttributionSource(int u){uid=u;}public static class Builder{private AttributionSource value;public Builder(int uid){value=new AttributionSource(uid);}public Builder setPackageName(String p){value.pkg=p;return this;}public AttributionSource build(){return value;}}}

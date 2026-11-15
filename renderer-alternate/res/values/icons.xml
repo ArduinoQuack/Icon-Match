@@ -1,0 +1,11 @@
+<resources>
+    <!-- Already composed PNGs: no Samsung tray, scaling, shadow or live-icon override. -->
+    <integer name="icon_bg_range">2</integer>
+    <integer name="icon_scale_size">100</integer>
+    <bool name="mask_from_theme">false</bool>
+    <bool name="enable_icon_shadow">false</bool>
+    <bool name="theme_designer_enable_third_party_app_icon">false</bool>
+    <bool name="liveicon_from_theme">false</bool>
+    <bool name="calendar_liveicon_from_theme">false</bool>
+    <bool name="clock_liveicon_from_theme">false</bool>
+</resources>

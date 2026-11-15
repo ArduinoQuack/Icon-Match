@@ -1,0 +1,1 @@
+package android.app;import android.os.*;public interface IApplicationThread extends IInterface{public static class Stub{public static IApplicationThread asInterface(IBinder binder){return ()->binder;}}}

@@ -1,0 +1,1 @@
+package android.content;public class AttributionSource{private final int uid;private final String pkg;public AttributionSource(int uid,String pkg){this.uid=uid;this.pkg=pkg;}public int getUid(){return uid;}public String getPackageName(){return pkg;}}

@@ -1,0 +1,70 @@
+{
+  "apps": [
+    {
+      "pkg": "com.pnc.ecommerce.mobile",
+      "label": "PNC",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiNkZjdjMjAiLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiI+UDwvdGV4dD48L3N2Zz4=",
+      "system": false,
+      "pack": false,
+      "active": false
+    },
+    {
+      "pkg": "com.instagram.android",
+      "label": "Instagram",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiNhOTYxYTciLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiI+STwvdGV4dD48L3N2Zz4=",
+      "system": false,
+      "pack": true,
+      "active": true
+    },
+    {
+      "pkg": "com.google.android.gm",
+      "label": "Gmail",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiNiZDc3NzciLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiI+RzwvdGV4dD48L3N2Zz4=",
+      "system": false,
+      "pack": true,
+      "active": true
+    },
+    {
+      "pkg": "app.immich",
+      "label": "Immich",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiM2YjlmOWMiLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiI+STwvdGV4dD48L3N2Zz4=",
+      "system": false,
+      "pack": false,
+      "active": false
+    },
+    {
+      "pkg": "com.spotify.music",
+      "label": "Spotify",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiM1MjhlNmIiLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiI+UzwvdGV4dD48L3N2Zz4=",
+      "system": false,
+      "pack": false,
+      "active": false
+    },
+    {
+      "pkg": "com.samsung.android.calculator",
+      "label": "Calculator",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTgiIGZpbGw9IiM3MzgyOTEiLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IndoaXRlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiI+QzwvdGV4dD48L3N2Zz4=",
+      "system": true,
+      "pack": false,
+      "active": false
+    }
+  ],
+  "state": {
+    "auto": true,
+    "root": true,
+    "rootPhase": "Root connected",
+    "key": true,
+    "aiVerified": true,
+    "model": "gpt-6.1-sol",
+    "baseURL": "https://cliproxy.dovgertz.com/v1",
+    "aiLimit": 20,
+    "loaded": true,
+    "pncPreview": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjI0IiBmaWxsPSIjNGE2MjUzIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUgMTUpIHNjYWxlKC43KSI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0gMTQgNzguNTYgTCAxNCAyNS4zNCBRIDE0IDEyLjM2IDIwLjQ5IDExLjE4IFEgMjYuMTUgMTAgMzAuNTIgMTcuNTUgTCAzOS4xMyAzMi41NCBaICIvPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNIDI4Ljg0IDEzLjEyIEwgNzQuOTQgMzkuNzIgUSA4Ni4xNyA0Ni4yMSA4My45NSA1Mi40MiBRIDgyLjEzIDU3LjkyIDczLjQxIDU3LjkyIEwgNTYuMTMgNTcuODggWiAiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTSA3OC4xIDU4LjY5IEwgMzIuMDEgODUuMyBRIDIwLjc3IDkxLjc5IDE2LjUgODYuNzYgUSAxMi42NiA4Mi40NCAxNy4wMSA3NC44OSBMIDI1LjY4IDU5Ljk0IFogIi8+PC9nPjwvc3ZnPg==",
+    "items": {},
+    "filters": {
+      "missing": true,
+      "hideSystem": true
+    },
+    "lastError": ""
+  }
+}

@@ -1,0 +1,1 @@
+package android.app;import android.os.*;public interface IServiceConnection extends IInterface{public static class Stub{public static IServiceConnection asInterface(IBinder binder){return ()->binder;}}}
