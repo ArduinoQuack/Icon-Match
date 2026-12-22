@@ -17,7 +17,7 @@ Automatically match your app icons to OneGlass on Samsung One UI.
 
 - A rooted Samsung phone running One UI.
 - OneGlass installed.
-- An OpenAI-compatible API connection for AI generation.
+- A Gemini or OpenAI-compatible API connection for AI generation.
 
 ## Getting started
 
@@ -26,7 +26,7 @@ Automatically match your app icons to OneGlass on Samsung One UI.
 3. Tap **Apply to all**.
 4. Enable automatic matching to handle apps you install later.
 
-You don’t need to apply an icon theme through Good Lock. Configure your AI service in Settings to generate icons missing from the pack.
+You don’t need to apply an icon theme through Good Lock. Configure your AI service and model in Settings to generate icons missing from the pack. You can enter the connection details or import a JSON configuration file.
 
 To remove Icon Match, restore your icons in the app before uninstalling.
 
