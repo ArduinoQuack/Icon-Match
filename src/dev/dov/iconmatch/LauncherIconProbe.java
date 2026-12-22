@@ -19,7 +19,7 @@ public final class LauncherIconProbe {
   Bitmap expected=BitmapFactory.decodeFile(source.getAbsolutePath());if(expected==null||expected.getWidth()>512||expected.getHeight()>512)throw new IOException("Invalid prepared icon");byte[] digest=IconProof.digest(new FileInputStream(source));
   String host=context.getPackageManager().resolveActivity(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME),PackageManager.MATCH_DEFAULT_ONLY).activityInfo.packageName;
   if(!host.equals("com.sec.android.app.launcher"))throw new IOException("One UI Home is not the current launcher");
-  stage="list-launcher-activities";LauncherApps launcher=context.getSystemService(LauncherApps.class);List<LauncherActivityInfo> activities=launcher.getActivityList(target,UserHandle.of(0));if(activities.isEmpty())throw new IOException("No enabled launcher activities");
+  stage="list-launcher-activities";LauncherApps launcher=context.getSystemService(LauncherApps.class);List<LauncherActivityInfo> activities=launcher.getActivityList(target,UserHandle.getUserHandleForUid(0));if(activities.isEmpty())throw new IOException("No enabled launcher activities");
   stage="render-icon-tray";
   try{Class<?> pm=Class.forName("android.app.ApplicationPackageManager");Method clear=pm.getDeclaredMethod("configurationChanged");clear.setAccessible(true);clear.invoke(null);}catch(ReflectiveOperationException ignored){}
   Class<?> solutionType=Class.forName("android.app.SemAppIconSolution");Object solution=solutionType.getMethod("getInstance",Context.class).invoke(null,context);solutionType.getMethod("checkAppIconThemePackage",Context.class).invoke(solution,context);

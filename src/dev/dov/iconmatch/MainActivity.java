@@ -173,7 +173,7 @@ public final class MainActivity extends Activity {
   boolean configured=KeyStoreSecret.configured(this)&&new java.net.URI(ProviderConfig.base(this)).getHost().equals(p.getString("key_host",""));
   JSONObject payload=new JSONObject().put("type","state").put("loaded",loaded).put("auto",p.getBoolean("auto",false)).put("root",p.getBoolean("root_granted",false))
    .put("rootPhase",p.getString("root_phase","")).put("key",configured).put("aiVerified",p.getBoolean("ai_verified",false)&&configured)
-   .put("baseURL",ProviderConfig.base(this)).put("model",ProviderConfig.model(this)).put("aiLimit",p.getInt("ai_limit",20))
+   .put("provider",ProviderConfig.provider(this)).put("baseURL",ProviderConfig.base(this)).put("model",ProviderConfig.model(this)).put("aiLimit",p.getInt("ai_limit",20))
    .put("lastError",WireText.limit(lastError,3000)).put("items",itemMap).put("batch",batch)
    .put("filters",new JSONObject().put("missing",p.getBoolean("filter_missing",true)).put("hideSystem",p.getBoolean("filter_system",true)));String encoded=payload.toString();if(!encoded.equals(lastStatePayload)){lastStatePayload=encoded;emit(payload);}
  }catch(Exception ignored){}}

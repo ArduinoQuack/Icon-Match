@@ -5,13 +5,13 @@ import java.net.URI;
 public final class ProviderConfig {
  public static final String DEFAULT_BASE="https://cliproxy.dovgertz.com/v1",DEFAULT_MODEL="gpt-6.1-sol";
  public static String base(Context context){return context.getSharedPreferences("settings",0).getString("baseURL",DEFAULT_BASE);}
- public static String model(Context context){return DEFAULT_MODEL;}
+ public static String model(Context context){return context.getSharedPreferences("settings",0).getString("model",DEFAULT_MODEL);}
+ public static String provider(Context context){return context.getSharedPreferences("settings",0).getString("provider","openai");}
  public static String authorizedKey(Context context)throws Exception{String host=new URI(base(context)).getHost(),bound=context.getSharedPreferences("settings",0).getString("key_host","");if(!host.equals(bound))throw new Exception("Import your connection file to authorize this AI endpoint.");return KeyStoreSecret.read(context);}
  public static void save(Context context,JSONObject config)throws Exception{
-  String provider=config.optString("provider","openai");if(!provider.equals("openai"))throw new Exception("Use an OpenAI-compatible provider.");
-  String base=config.optString("baseURL",DEFAULT_BASE).trim().replaceAll("/+$","");URI uri=new URI(base);
-  if(!"https".equals(uri.getScheme())||uri.getHost()==null||uri.getUserInfo()!=null||uri.getQuery()!=null||uri.getFragment()!=null)throw new Exception("Use an HTTPS API base URL without credentials in the address.");
-  String model=DEFAULT_MODEL;
+  AiEndpoint endpoint=new AiEndpoint(config.optString("provider","openai"),config.optString("baseURL",DEFAULT_BASE));
+  String provider=endpoint.provider,base=endpoint.base;URI uri=new URI(base);
+  String model=AiEndpoint.model(config.optString("model",provider.equals("gemini")?"gemini-3.5-flash-lite":DEFAULT_MODEL));
   String key=config.optString("apiKey","").trim();String oldHost=context.getSharedPreferences("settings",0).getString("key_host","");
   if(key.isEmpty()&&KeyStoreSecret.configured(context)&&!oldHost.isEmpty()&&!oldHost.equals(uri.getHost()))throw new Exception("Import or enter the key for the new API host.");
   if(!key.isEmpty())KeyStoreSecret.save(context,key);

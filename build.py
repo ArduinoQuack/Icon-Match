@@ -69,7 +69,7 @@ with zipfile.ZipFile(base) as original, zipfile.ZipFile(unsigned, 'w', zipfile.Z
     out.write(helper,'assets/root-helper.jar')
 aligned = build / 'aligned.apk'
 run(bt / 'zipalign', '-f', '-p', '4', unsigned, aligned)
-artifact = root / 'Icon-Match-0.16.apk'
+artifact = root / 'Icon-Match-0.17.apk'
 run(bt / 'apksigner', 'sign', '--ks', key, '--ks-key-alias', 'iconmatch',
     '--ks-pass', 'pass:local-iconmatch-test', '--key-pass', 'pass:local-iconmatch-test',
     '--out', artifact, aligned)
